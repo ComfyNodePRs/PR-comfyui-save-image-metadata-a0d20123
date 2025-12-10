@@ -1,0 +1,5 @@
+[project]
+name = "comfyui-save-image-metadata"
+version = "1.0.0"
+description = "Save images with matching metadata files containing workflow and generation settings"
+license = {text = "MIT"}
